@@ -4372,7 +4372,7 @@
     },
     {
       "project_id": "ouNrBQtq",
-      "slug": "sophisticated-backpacks-(unoffical-fabric-port)",
+      "slug": "sophisticated-backpacks-unoffical-fabric-port",
       "title": "Sophisticated Backpacks (Unoffical Fabric port)",
       "description": "This is the Unofficial Fabric version of Sophisticated Backpacks.",
       "categories": [
@@ -4380,7 +4380,7 @@
         "storage"
       ],
       "project_type": "mod",
-      "url": "https://modrinth.com/mod/sophisticated-backpacks-(unoffical-fabric-port)",
+      "url": "https://modrinth.com/mod/sophisticated-backpacks-unoffical-fabric-port",
       "appeared_in": [
         "4.0",
         "4.1",
@@ -4396,14 +4396,14 @@
     },
     {
       "project_id": "9jxwkYQL",
-      "slug": "sophisticated-core-(unofficial-fabric-port)",
+      "slug": "sophisticated-core-unofficial-fabric-port",
       "title": "Sophisticated Core (Unofficial Fabric port)",
       "description": "This is the Unofficial Fabric version of Sophisticated Core",
       "categories": [
         "library"
       ],
       "project_type": "mod",
-      "url": "https://modrinth.com/mod/sophisticated-core-(unofficial-fabric-port)",
+      "url": "https://modrinth.com/mod/sophisticated-core-unofficial-fabric-port",
       "appeared_in": [
         "4.0",
         "4.1",
