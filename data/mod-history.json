@@ -2452,7 +2452,7 @@
     },
     {
       "project_id": "ZVzW5oNS",
-      "slug": "incendium",
+      "slug": "incendium-legacy",
       "title": "Incendium Legacy",
       "description": "A nether biome overhaul combined with challenging structures to conquer, unique weapons to obtain, and tricky mobs to defeat.",
       "categories": [
@@ -2460,7 +2460,7 @@
         "worldgen"
       ],
       "project_type": "mod",
-      "url": "https://modrinth.com/mod/incendium",
+      "url": "https://modrinth.com/mod/incendium-legacy",
       "appeared_in": [
         "2.2",
         "4.4",
