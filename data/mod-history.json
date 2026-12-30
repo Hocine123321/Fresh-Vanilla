@@ -4440,7 +4440,7 @@
       "project_id": "ZouiUX7t",
       "slug": "sound",
       "title": "Sounds",
-      "description": "It's what it says on the tin. A complete upgrade to Minecraft's SFX with over 170 new sound effects for UIs, items, blocks and more.",
+      "description": "It's what it says on the tin. Configurable new sound effects for blocks, items, inventories, chat and more.",
       "categories": [
         "game-mechanics",
         "utility"
